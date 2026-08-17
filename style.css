@@ -22,7 +22,7 @@ h2 {
     max-width: 420px;
     margin: 80px auto;
     padding: 35px;
-    background-color: rgb(107, 41, 155);
+    background-color: rgb(165, 65, 236);
     border: 1px solid #26262e;
     border-radius: 15px;
     box-sizing: border-box;
@@ -126,22 +126,15 @@ h2 {
     text-align: center;
     margin-bottom: 20px;
 }
-
 .signup {
     text-align: center;
     width: 100%;
     margin-top: 20px;
-    color: blue;
+    color: rgb(20, 6, 95);
     text-decoration: underline;
     cursor: pointer;
 }
 
-
-/* =========================
-   RESPONSIVE DESIGN
-   ========================= */
-
-/* Tablets */
 @media screen and (max-width: 768px) {
 
     .container {
@@ -161,24 +154,18 @@ h2 {
     }
 }
 
-
-/* Mobile Phones */
 @media screen and (max-width: 480px) {
-
     body {
         padding: 10px;
         box-sizing: border-box;
     }
-
     h1 {
         font-size: 24px;
         margin-top: 10px;
     }
-
     h2 {
         font-size: 20px;
     }
-
     .container {
         width: 100%;
         max-width: 100%;
@@ -186,26 +173,20 @@ h2 {
         padding: 25px 20px;
         border-radius: 12px;
     }
-
     .auth-brand {
         gap: 8px;
         margin-bottom: 20px;
     }
-
     .auth-brand img {
         width: 26px;
         height: 26px;
     }
-
     .auth-brand h2 {
         font-size: 18px;
     }
-
     .form-row {
         width: 100%;
     }
-
-    /* Labels */
     .form-row > label:not([for="terms"]) {
         display: block;
         width: 100%;
@@ -214,8 +195,6 @@ h2 {
         margin-bottom: 5px;
         white-space: normal;
     }
-
-    /* Input boxes */
     .form-row input[type="text"],
     .form-row input[type="email"],
     .form-row input[type="password"] {
@@ -224,46 +203,35 @@ h2 {
         height: 38px;
         margin-bottom: 15px;
     }
-
-    /* Remember Me / Checkbox */
     .form-row input[type="checkbox"] {
         width: 16px;
         height: 16px;
         margin-left: 0;
         margin-right: 5px;
     }
-
-    /* Terms */
     .form-row label[for="terms"] {
         display: inline;
         width: auto;
         text-align: left;
         white-space: normal;
     }
-
-    /* Login Button */
     #loginButton {
         width: 100%;
         padding: 10px;
         margin-top: 20px;
     }
-
-    /* Signup */
     .signup {
         width: 100%;
         text-align: center;
         margin-top: 15px;
         font-size: 14px;
     }
-
     #signup-link {
         text-align: center;
         margin-top: 15px;
     }
 }
 
-
-/* Very Small Phones */
 @media screen and (max-width: 360px) {
 
     .container {
