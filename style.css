@@ -10,7 +10,8 @@ h1 {
     color: white;
     text-align: center;
 }
-h2{
+
+h2 {
     margin-top: 20px;
     color: white;
     text-align: center;
@@ -53,10 +54,12 @@ h2{
     width: 100%;
     margin: 0 auto;
 }
+
 #signup-link {
     text-align: center;
     margin-top: 20px;
 }
+
 .form-row > label:not([for="terms"]) {
     display: inline-block;
     width: 125px;
@@ -81,7 +84,7 @@ h2{
 .form-row input[type="checkbox"] {
     width: 16px;
     height: 16px;
-    margin: 5px 5px 5px 0;
+    margin: 5px 5px 5px 30px;
     vertical-align: middle;
 }
 
@@ -124,10 +127,6 @@ h2{
     margin-bottom: 20px;
 }
 
-.form-row input[type="checkbox"] {
-    margin-left: 30px;
-}
-
 .signup {
     text-align: center;
     width: 100%;
@@ -135,4 +134,157 @@ h2{
     color: blue;
     text-decoration: underline;
     cursor: pointer;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+   ========================= */
+
+/* Tablets */
+@media screen and (max-width: 768px) {
+
+    .container {
+        max-width: 90%;
+        margin: 50px auto;
+        padding: 30px;
+    }
+
+    .form-row > label:not([for="terms"]) {
+        width: 120px;
+    }
+
+    .form-row input[type="text"],
+    .form-row input[type="email"],
+    .form-row input[type="password"] {
+        width: 190px;
+    }
+}
+
+
+/* Mobile Phones */
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    h1 {
+        font-size: 24px;
+        margin-top: 10px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+        margin: 30px auto;
+        padding: 25px 20px;
+        border-radius: 12px;
+    }
+
+    .auth-brand {
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    .auth-brand img {
+        width: 26px;
+        height: 26px;
+    }
+
+    .auth-brand h2 {
+        font-size: 18px;
+    }
+
+    .form-row {
+        width: 100%;
+    }
+
+    /* Labels */
+    .form-row > label:not([for="terms"]) {
+        display: block;
+        width: 100%;
+        text-align: left;
+        margin-right: 0;
+        margin-bottom: 5px;
+        white-space: normal;
+    }
+
+    /* Input boxes */
+    .form-row input[type="text"],
+    .form-row input[type="email"],
+    .form-row input[type="password"] {
+        display: block;
+        width: 100%;
+        height: 38px;
+        margin-bottom: 15px;
+    }
+
+    /* Remember Me / Checkbox */
+    .form-row input[type="checkbox"] {
+        width: 16px;
+        height: 16px;
+        margin-left: 0;
+        margin-right: 5px;
+    }
+
+    /* Terms */
+    .form-row label[for="terms"] {
+        display: inline;
+        width: auto;
+        text-align: left;
+        white-space: normal;
+    }
+
+    /* Login Button */
+    #loginButton {
+        width: 100%;
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    /* Signup */
+    .signup {
+        width: 100%;
+        text-align: center;
+        margin-top: 15px;
+        font-size: 14px;
+    }
+
+    #signup-link {
+        text-align: center;
+        margin-top: 15px;
+    }
+}
+
+
+/* Very Small Phones */
+@media screen and (max-width: 360px) {
+
+    .container {
+        padding: 20px 15px;
+    }
+
+    .auth-brand h2 {
+        font-size: 16px;
+    }
+
+    .form-row > label:not([for="terms"]) {
+        font-size: 14px;
+    }
+
+    .form-row input[type="text"],
+    .form-row input[type="email"],
+    .form-row input[type="password"] {
+        height: 36px;
+    }
+
+    .signup {
+        font-size: 13px;
+    }
 }
